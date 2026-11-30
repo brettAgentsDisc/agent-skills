@@ -1636,7 +1636,7 @@ integrations/
 - Name: `jamf_pro`
 - Path: `packages/jamf_pro/`
 - Description: Collect logs and inventory data from Jamf Pro with Elastic Agent
-- Version: 3.1.0
+- Version: 4.0.0
 - Categories: cloud, custom
 - Docs: `packages/jamf_pro/docs/README.md`
 
