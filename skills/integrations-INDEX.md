@@ -100,7 +100,7 @@ integrations/
 - Name: `akamai`
 - Path: `packages/akamai/`
 - Description: Collect logs from Akamai with Elastic Agent.
-- Version: 4.2.0
+- Version: 4.3.0
 - Docs: `packages/akamai/docs/README.md`
 
 ### Amazon Security Lake
@@ -347,7 +347,7 @@ integrations/
 - Name: `azure`
 - Path: `packages/azure/`
 - Description: This Elastic integration collects logs from Azure
-- Version: 1.40.4
+- Version: 1.41.0
 - Categories: cloud, azure, observability
 - Docs: `packages/azure/docs/README.md`
 
@@ -1382,7 +1382,7 @@ integrations/
 - Name: `google_workspace`
 - Path: `packages/google_workspace/`
 - Description: Collect logs from Google Workspace with Elastic Agent.
-- Version: 3.14.0
+- Version: 3.15.0
 - Categories: productivity, productivity_security, security
 - Docs: `packages/google_workspace/docs/README.md`
 
@@ -1580,7 +1580,7 @@ integrations/
 - Name: `infoblox_nios`
 - Path: `packages/infoblox_nios/`
 - Description: Collect logs from Infoblox NIOS with Elastic Agent.
-- Version: 2.2.0
+- Version: 2.2.1
 - Categories: security, network, dns_security
 - Docs: `packages/infoblox_nios/docs/README.md`
 
@@ -2624,7 +2624,7 @@ integrations/
 - Name: `sentinel_one`
 - Path: `packages/sentinel_one/`
 - Description: Collect logs from SentinelOne with Elastic Agent.
-- Version: 2.14.1
+- Version: 2.15.0
 - Categories: security, edr_xdr
 - Docs: `packages/sentinel_one/docs/README.md`
 
@@ -3037,7 +3037,7 @@ integrations/
 - Name: `ti_eset`
 - Path: `packages/ti_eset/`
 - Description: Ingest threat intelligence indicators from ESET Threat Intelligence with Elastic Agent.
-- Version: 1.19.0
+- Version: 1.20.0
 - Categories: security, threat_intel
 - Docs: `packages/ti_eset/docs/README.md`
 
