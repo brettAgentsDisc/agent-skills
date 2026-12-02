@@ -111,11 +111,11 @@ integrations/
 - Categories: aws, security
 - Docs: `packages/amazon_security_lake/docs/README.md`
 
-### Apache HTTP Server
+### Apache HTTP Server (ECS)
 - Name: `apache`
 - Path: `packages/apache/`
 - Description: Collect access logs, error logs, and mod_status metrics from Apache HTTP Server via Elastic Agent.
-- Version: 3.0.2
+- Version: 3.0.3
 - Categories: web, observability
 - Docs: `packages/apache/docs/README.md`
 
@@ -127,11 +127,11 @@ integrations/
 - Categories: web, observability, opentelemetry
 - Docs: `packages/apache_input_otel/docs/README.md`
 
-### Apache OpenTelemetry Assets
+### Apache HTTP Server OpenTelemetry Assets
 - Name: `apache_otel`
 - Path: `packages/apache_otel/`
 - Description: Apache HTTP Server Assets for OpenTelemetry Collector
-- Version: 0.6.1
+- Version: 0.6.2
 - Categories: observability, web, opentelemetry
 - Docs: `packages/apache_otel/docs/README.md`
 
@@ -139,7 +139,7 @@ integrations/
 - Name: `apache_spark`
 - Path: `packages/apache_spark/`
 - Description: Collect metrics from Apache Spark clusters via Jolokia JMX.
-- Version: 1.5.2
+- Version: 1.5.3
 - Categories: observability, analytics_engine
 - Docs: `packages/apache_spark/docs/README.md`
 
@@ -147,7 +147,7 @@ integrations/
 - Name: `apache_tomcat`
 - Path: `packages/apache_tomcat/`
 - Description: Collect logs and metrics from Apache Tomcat via Elastic Agent.
-- Version: 1.13.3
+- Version: 1.13.4
 - Categories: web, observability
 - Docs: `packages/apache_tomcat/docs/README.md`
 
@@ -155,7 +155,7 @@ integrations/
 - Name: `apache_tomcat_otel`
 - Path: `packages/apache_tomcat_otel/`
 - Description: Apache Tomcat Assets from OpenTelemetry Collector
-- Version: 0.3.2
+- Version: 0.3.3
 - Categories: observability, web, application_observability, opentelemetry
 - Docs: `packages/apache_tomcat_otel/docs/README.md`
 
@@ -813,7 +813,7 @@ integrations/
 - Name: `cloudflare_logpush`
 - Path: `packages/cloudflare_logpush/`
 - Description: Collect logs from Cloudflare with Elastic Agent.
-- Version: 2.6.0
+- Version: 2.7.0
 - Categories: security, network, cdn_security
 - Docs: `packages/cloudflare_logpush/docs/README.md`
 
@@ -1062,7 +1062,7 @@ integrations/
 - Name: `entityanalytics_ad`
 - Path: `packages/entityanalytics_ad/`
 - Description: Collect User Identities from Active Directory Entity with Elastic Agent.
-- Version: 0.24.2
+- Version: 0.24.3
 - Categories: security, advanced_analytics_ueba
 - Docs: `packages/entityanalytics_ad/docs/README.md`
 
@@ -1242,7 +1242,7 @@ integrations/
 - Name: `fortinet_fortigate`
 - Path: `packages/fortinet_fortigate/`
 - Description: Collect logs from Fortinet FortiGate firewalls with Elastic Agent.
-- Version: 1.37.0
+- Version: 1.37.1
 - Docs: `packages/fortinet_fortigate/docs/README.md`
 
 ### Fortinet FortiMail
@@ -1398,7 +1398,7 @@ integrations/
 - Name: `greenhouse`
 - Path: `packages/greenhouse/`
 - Description: Collect audit logs from Greenhouse ATS with Elastic Agent.
-- Version: 0.3.0
+- Version: 0.3.1
 - Categories: security
 - Docs: `packages/greenhouse/docs/README.md`
 
@@ -1513,11 +1513,11 @@ integrations/
 - Categories: message_queue, opentelemetry, observability
 - Docs: `packages/ibmmq_otel/docs/README.md`
 
-### IIS
+### IIS (ECS)
 - Name: `iis`
 - Path: `packages/iis/`
 - Description: Collect access logs, error logs, and performance metrics from IIS on Windows via Elastic Agent.
-- Version: 1.24.9
+- Version: 1.24.10
 - Categories: web, observability
 - Docs: `packages/iis/docs/README.md`
 
@@ -1529,11 +1529,11 @@ integrations/
 - Categories: web, observability, opentelemetry
 - Docs: `packages/iis_input_otel/docs/README.md`
 
-### IIS OpenTelemetry assets
+### IIS OpenTelemetry Assets
 - Name: `iis_otel`
 - Path: `packages/iis_otel/`
 - Description: IIS Assets for OpenTelemetry Collector
-- Version: 0.5.2
+- Version: 0.5.3
 - Categories: web, observability, opentelemetry
 - Docs: `packages/iis_otel/docs/README.md`
 
@@ -2363,7 +2363,7 @@ integrations/
 - Name: `prisma_cloud`
 - Path: `packages/prisma_cloud/`
 - Description: Collect logs from Prisma Cloud with Elastic Agent.
-- Version: 4.5.0
+- Version: 4.5.1
 - Categories: security, cloudsecurity_cdr, misconfiguration_workflow, vulnerability_workflow
 - Docs: `packages/prisma_cloud/docs/README.md`
 
@@ -2532,11 +2532,11 @@ integrations/
 - Categories: security, vulnerability_management, vulnerability_workflow, cloudsecurity_cdr
 - Docs: `packages/rapid7_insightvm/docs/README.md`
 
-### Redis
+### Redis (ECS)
 - Name: `redis`
 - Path: `packages/redis/`
 - Description: Collect logs and metrics from Redis via Elastic Agent. Includes slow logs, key statistics, and server metrics.
-- Version: 1.21.2
+- Version: 1.21.3
 - Categories: datastore, observability
 - Docs: `packages/redis/docs/README.md`
 
@@ -2552,7 +2552,7 @@ integrations/
 - Name: `redis_otel`
 - Path: `packages/redis_otel/`
 - Description: Redis Assets for OpenTelemetry Collector
-- Version: 0.3.2
+- Version: 0.3.3
 - Categories: datastore, observability, opentelemetry
 - Docs: `packages/redis_otel/docs/README.md`
 
@@ -2560,7 +2560,7 @@ integrations/
 - Name: `redisenterprise`
 - Path: `packages/redisenterprise/`
 - Description: Collect metrics from Redis Enterprise clusters via the Prometheus endpoint.
-- Version: 0.12.2
+- Version: 0.12.3
 - Categories: datastore, observability
 - Docs: `packages/redisenterprise/docs/README.md`
 
@@ -2568,7 +2568,7 @@ integrations/
 - Name: `redisenterprise_otel`
 - Path: `packages/redisenterprise_otel/`
 - Description: Redis Enterprise Assets for OpenTelemetry Collector
-- Version: 0.3.2
+- Version: 0.3.3
 - Categories: datastore, observability, opentelemetry
 - Docs: `packages/redisenterprise_otel/docs/README.md`
 
@@ -2696,7 +2696,7 @@ integrations/
 - Name: `splunk`
 - Path: `packages/splunk/`
 - Description: Collect logs from Splunk with Elastic Agent.
-- Version: 1.3.0
+- Version: 1.4.0
 - Categories: security, siem
 - Docs: `packages/splunk/docs/README.md`
 
@@ -3037,7 +3037,7 @@ integrations/
 - Name: `ti_eset`
 - Path: `packages/ti_eset/`
 - Description: Ingest threat intelligence indicators from ESET Threat Intelligence with Elastic Agent.
-- Version: 1.20.0
+- Version: 1.20.1
 - Categories: security, threat_intel
 - Docs: `packages/ti_eset/docs/README.md`
 
@@ -3045,7 +3045,7 @@ integrations/
 - Name: `ti_flashpoint`
 - Path: `packages/ti_flashpoint/`
 - Description: Collect logs from Flashpoint with Elastic Agent.
-- Version: 0.8.0
+- Version: 0.8.1
 - Categories: security, threat_intel
 - Docs: `packages/ti_flashpoint/docs/README.md`
 
