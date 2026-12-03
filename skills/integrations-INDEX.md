@@ -790,7 +790,7 @@ integrations/
 - Name: `cloud_defend`
 - Path: `packages/cloud_defend/`
 - Description: Elastic Defend for Containers (BETA) provides cloud-native runtime protections for containerized environments.
-- Version: 1.4.2-beta
+- Version: 1.4.3-beta
 - Categories: containers, kubernetes
 - Docs: `packages/cloud_defend/docs/README.md`
 
@@ -1009,7 +1009,7 @@ integrations/
 - Name: `elastic_agent`
 - Path: `packages/elastic_agent/`
 - Description: Collect logs and metrics from Elastic Agents.
-- Version: 2.9.6
+- Version: 2.9.7
 - Docs: `packages/elastic_agent/docs/README.md`
 
 ### Elastic Connectors
@@ -1993,11 +1993,11 @@ integrations/
 - Categories: observability, datastore, opentelemetry
 - Docs: `packages/mongodb_otel/docs/README.md`
 
-### MySQL
+### MySQL (ECS)
 - Name: `mysql`
 - Path: `packages/mysql/`
 - Description: Collect error logs, slow logs, and performance metrics from MySQL via Elastic Agent.
-- Version: 1.31.1
+- Version: 1.31.2
 - Categories: datastore, observability
 - Docs: `packages/mysql/docs/README.md`
 
@@ -2005,7 +2005,7 @@ integrations/
 - Name: `mysql_enterprise`
 - Path: `packages/mysql_enterprise/`
 - Description: Collect MySQL Enterprise audit logs for security monitoring.
-- Version: 1.18.0
+- Version: 1.18.1
 - Categories: security
 - Docs: `packages/mysql_enterprise/docs/README.md`
 
@@ -2021,7 +2021,7 @@ integrations/
 - Name: `mysql_otel`
 - Path: `packages/mysql_otel/`
 - Description: MySQL Assets for OpenTelemetry Collector
-- Version: 0.6.1
+- Version: 0.6.2
 - Categories: datastore, observability, opentelemetry
 - Docs: `packages/mysql_otel/docs/README.md`
 
@@ -2228,7 +2228,7 @@ integrations/
 - Name: `osquery_manager`
 - Path: `packages/osquery_manager/`
 - Description: Deploy Osquery with Elastic Agent, then run and schedule queries in Kibana
-- Version: 1.36.0
+- Version: 1.37.0
 - Categories: security
 - Docs: `packages/osquery_manager/docs/README.md`
 
@@ -2616,7 +2616,7 @@ integrations/
 - Name: `security_detection_engine`
 - Path: `packages/security_detection_engine/`
 - Description: Prebuilt detection rules for Elastic Security
-- Version: 9.6.2
+- Version: 9.6.3
 - Categories: security, siem
 - Docs: `packages/security_detection_engine/docs/README.md`
 
@@ -2958,7 +2958,7 @@ integrations/
 - Name: `ti_abusech`
 - Path: `packages/ti_abusech/`
 - Description: Ingest threat intelligence indicators from URL Haus, Malware Bazaar, and Threat Fox feeds with Elastic Agent.
-- Version: 5.4.0
+- Version: 5.4.1
 - Categories: security, threat_intel
 - Docs: `packages/ti_abusech/docs/README.md`
 
