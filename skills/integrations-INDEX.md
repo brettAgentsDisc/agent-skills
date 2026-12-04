@@ -80,11 +80,11 @@ integrations/
 - Categories: observability
 - Docs: `packages/airflow/docs/README.md`
 
-### Airflow OpenTelemetry
+### Airflow OpenTelemetry Assets
 - Name: `airflow_otel`
 - Path: `packages/airflow_otel/`
 - Description: Airflow OpenTelemetry Integration.
-- Version: 0.3.0
+- Version: 0.3.1
 - Categories: opentelemetry, observability, process_manager
 - Docs: `packages/airflow_otel/docs/README.md`
 
@@ -726,7 +726,7 @@ integrations/
 - Name: `cisco_secure_email_gateway`
 - Path: `packages/cisco_secure_email_gateway/`
 - Description: Collect logs from Cisco Secure Email Gateway with Elastic Agent.
-- Version: 1.30.0
+- Version: 1.30.1
 - Categories: security, network, email_security
 - Docs: `packages/cisco_secure_email_gateway/docs/README.md`
 
@@ -1098,11 +1098,11 @@ integrations/
 - Categories: observability
 - Docs: `packages/envoyproxy/docs/README.md`
 
-### Envoyproxy OpenTelemetry assets
+### Envoyproxy OpenTelemetry Assets
 - Name: `envoyproxy_otel`
 - Path: `packages/envoyproxy_otel/`
 - Description: Envoyproxy Assets for OpenTelemetry Collector
-- Version: 0.4.0
+- Version: 0.4.1
 - Categories: observability, opentelemetry
 - Docs: `packages/envoyproxy_otel/docs/README.md`
 
@@ -1150,7 +1150,7 @@ integrations/
 - Name: `f5_bigip`
 - Path: `packages/f5_bigip/`
 - Description: Collect logs from F5 BIG-IP with Elastic Agent.
-- Version: 1.29.0
+- Version: 1.30.0
 - Categories: security
 - Docs: `packages/f5_bigip/docs/README.md`
 
@@ -1418,11 +1418,11 @@ integrations/
 - Categories: load_balancer, observability
 - Docs: `packages/haproxy/docs/README.md`
 
-### Haproxy OpenTelemetry Assets
+### HAProxy OpenTelemetry Assets
 - Name: `haproxy_otel`
 - Path: `packages/haproxy_otel/`
 - Description: Haproxy Assets for OpenTelemetry Collector
-- Version: 0.3.1
+- Version: 0.3.2
 - Categories: observability, web, opentelemetry
 - Docs: `packages/haproxy_otel/docs/README.md`
 
@@ -1552,19 +1552,19 @@ integrations/
 - Categories: security
 - Docs: `packages/imperva_cloud_waf/docs/README.md`
 
-### InfluxDb
+### InfluxDB
 - Name: `influxdb`
 - Path: `packages/influxdb/`
 - Description: Collect metrics from Influxdb database
-- Version: 0.11.0
+- Version: 0.11.1
 - Categories: datastore, observability
 - Docs: `packages/influxdb/docs/README.md`
 
-### InfluxDb OpenTelemetry Assets
+### InfluxDB OpenTelemetry Assets
 - Name: `influxdb_otel`
 - Path: `packages/influxdb_otel/`
 - Description: InfluxDb Assets for OpenTelemetry Collector
-- Version: 0.3.1
+- Version: 0.3.2
 - Categories: datastore, observability, opentelemetry
 - Docs: `packages/influxdb_otel/docs/README.md`
 
@@ -1705,7 +1705,7 @@ integrations/
 - Name: `kafka`
 - Path: `packages/kafka/`
 - Description: Monitor Kafka broker health - logs and metrics via Jolokia JMX and Elastic Agent.
-- Version: 1.27.3
+- Version: 1.27.4
 - Categories: stream_processing, observability
 - Docs: `packages/kafka/docs/README.md`
 
@@ -1713,7 +1713,7 @@ integrations/
 - Name: `kafka_connect`
 - Path: `packages/kafka_connect/`
 - Description: Collect metrics from Kafka Connect instances via Jolokia JMX.
-- Version: 0.1.2
+- Version: 0.1.3
 - Categories: message_queue, observability, monitoring, infrastructure
 - Docs: `packages/kafka_connect/docs/README.md`
 
@@ -1721,7 +1721,7 @@ integrations/
 - Name: `kafka_log`
 - Path: `packages/kafka_log/`
 - Description: Consume log data from Kafka topics via Elastic Agent. Use this to route existing Kafka log streams into Elasticsearch.
-- Version: 2.1.2
+- Version: 2.1.3
 - Categories: observability, custom
 - Docs: `packages/kafka_log/docs/README.md`
 
@@ -1729,7 +1729,7 @@ integrations/
 - Name: `kafka_otel`
 - Path: `packages/kafka_otel/`
 - Description: Kafka Assets for OpenTelemetry Collector
-- Version: 0.3.1
+- Version: 0.3.2
 - Categories: observability, message_queue, opentelemetry
 - Docs: `packages/kafka_otel/docs/README.md`
 
@@ -1859,11 +1859,11 @@ integrations/
 - Categories: observability
 - Docs: `packages/memcached/docs/README.md`
 
-### Memcached OpenTelemetry assets
+### Memcached OpenTelemetry Assets
 - Name: `memcached_otel`
 - Path: `packages/memcached_otel/`
 - Description: Memcached Assets for OpenTelemetry Collector
-- Version: 0.3.0
+- Version: 0.3.1
 - Categories: observability, opentelemetry
 - Docs: `packages/memcached_otel/docs/README.md`
 
@@ -1939,11 +1939,11 @@ integrations/
 - Categories: database_security, security, observability
 - Docs: `packages/microsoft_sqlserver/docs/README.md`
 
-### Microsoft SQL Server Assets
+### Microsoft SQL Server OpenTelemetry Assets
 - Name: `microsoft_sqlserver_otel`
 - Path: `packages/microsoft_sqlserver_otel/`
 - Description: Microsoft SQL Server Assets
-- Version: 0.3.1
+- Version: 0.3.2
 - Categories: datastore, opentelemetry, observability
 - Docs: `packages/microsoft_sqlserver_otel/docs/README.md`
 
@@ -2101,31 +2101,31 @@ integrations/
 - Name: `nginx_ingress_controller`
 - Path: `packages/nginx_ingress_controller/`
 - Description: Collect access and error logs from nginx-ingress pods. Use this instead of the standard Nginx integration when running the Kubernetes ingress controller.
-- Version: 1.14.3
+- Version: 1.14.4
 - Categories: observability, containers, kubernetes
 - Docs: `packages/nginx_ingress_controller/docs/README.md`
 
-### Nginx Ingress Controller OpenTelemetry Logs
+### Nginx Ingress Controller OpenTelemetry Assets
 - Name: `nginx_ingress_controller_otel`
 - Path: `packages/nginx_ingress_controller_otel/`
 - Description: Collect Nginx Ingress Controller logs using the OpenTelemetry collector.
-- Version: 0.4.2
+- Version: 0.4.3
 - Categories: observability, containers, kubernetes, opentelemetry
 - Docs: `packages/nginx_ingress_controller_otel/docs/README.md`
 
-### NGINX OpenTelemetry Input
+### Nginx OpenTelemetry Input
 - Name: `nginx_otel_input`
 - Path: `packages/nginx_input_otel/`
 - Description: Collect Nginx metrics via the OTel nginxreceiver.
-- Version: 0.3.1
+- Version: 0.3.2
 - Categories: web, observability, opentelemetry
 - Docs: `packages/nginx_input_otel/docs/README.md`
 
-### NGINX OpenTelemetry Assets
+### Nginx OpenTelemetry Assets
 - Name: `nginx_otel`
 - Path: `packages/nginx_otel/`
 - Description: NGINX OpenTelemetry Assets 
-- Version: 0.11.0
+- Version: 0.11.1
 - Categories: observability, web, opentelemetry
 - Docs: `packages/nginx_otel/docs/README.md`
 
@@ -2435,7 +2435,7 @@ integrations/
 - Name: `proofpoint_itm`
 - Path: `packages/proofpoint_itm/`
 - Description: Collect logs from Proofpoint ITM using Elastic Agent.
-- Version: 1.3.0
+- Version: 1.4.0
 - Categories: security
 - Docs: `packages/proofpoint_itm/docs/README.md`
 
@@ -2509,11 +2509,11 @@ integrations/
 - Categories: message_queue, observability
 - Docs: `packages/rabbitmq/docs/README.md`
 
-### RabbitMQ OpenTelemetry assets
+### RabbitMQ OpenTelemetry Assets
 - Name: `rabbitmq_otel`
 - Path: `packages/rabbitmq_otel/`
 - Description: RabbitMQ Assets for OpenTelemetry Collector
-- Version: 0.3.0
+- Version: 0.3.1
 - Categories: message_queue, observability, opentelemetry
 - Docs: `packages/rabbitmq_otel/docs/README.md`
 
@@ -3416,11 +3416,11 @@ integrations/
 - Categories: observability
 - Docs: `packages/zookeeper/docs/README.md`
 
-### Zookeeper OTel Assets
+### ZooKeeper OpenTelemetry Assets
 - Name: `zookeeper_otel`
 - Path: `packages/zookeeper_otel/`
 - Description: Zookeeper OTel Assets
-- Version: 0.3.0
+- Version: 0.3.1
 - Categories: observability, opentelemetry
 - Docs: `packages/zookeeper_otel/docs/README.md`
 
