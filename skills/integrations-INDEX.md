@@ -379,7 +379,7 @@ integrations/
 - Name: `azure_billing`
 - Path: `packages/azure_billing/`
 - Description: Collect billing metrics with Elastic Agent.
-- Version: 1.14.1
+- Version: 1.15.0
 - Categories: cloud, observability, azure
 - Docs: `packages/azure_billing/docs/README.md`
 
@@ -1398,7 +1398,7 @@ integrations/
 - Name: `greenhouse`
 - Path: `packages/greenhouse/`
 - Description: Collect audit logs from Greenhouse ATS with Elastic Agent.
-- Version: 0.3.1
+- Version: 0.3.2
 - Categories: security
 - Docs: `packages/greenhouse/docs/README.md`
 
@@ -2854,7 +2854,7 @@ integrations/
 - Name: `system`
 - Path: `packages/system/`
 - Description: Collect system logs and metrics from your servers with Elastic Agent.
-- Version: 3.5.0
+- Version: 3.5.1
 - Categories: os_system
 - Docs: `packages/system/docs/README.md`
 
