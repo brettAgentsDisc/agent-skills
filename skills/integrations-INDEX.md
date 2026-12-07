@@ -798,7 +798,7 @@ integrations/
 - Name: `cloud_security_posture`
 - Path: `packages/cloud_security_posture/`
 - Description: Identify & remediate configuration risks in your Cloud infrastructure
-- Version: 3.5.1
+- Version: 3.5.2-preview01
 - Categories: security, cloudsecurity_cdr, misconfiguration_workflow, vulnerability_workflow
 - Docs: `packages/cloud_security_posture/docs/README.md`
 
