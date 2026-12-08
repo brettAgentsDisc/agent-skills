@@ -347,7 +347,7 @@ integrations/
 - Name: `azure`
 - Path: `packages/azure/`
 - Description: This Elastic integration collects logs from Azure
-- Version: 1.41.0
+- Version: 1.41.1
 - Categories: cloud, azure, observability
 - Docs: `packages/azure/docs/README.md`
 
@@ -813,7 +813,7 @@ integrations/
 - Name: `cloudflare_logpush`
 - Path: `packages/cloudflare_logpush/`
 - Description: Collect logs from Cloudflare with Elastic Agent.
-- Version: 2.7.0
+- Version: 2.7.1
 - Categories: security, network, cdn_security
 - Docs: `packages/cloudflare_logpush/docs/README.md`
 
@@ -1012,11 +1012,11 @@ integrations/
 - Version: 2.9.7
 - Docs: `packages/elastic_agent/docs/README.md`
 
-### Elastic Connectors
+### Elastic Content Crawlers
 - Name: `elastic_connectors`
 - Path: `packages/elastic_connectors/`
 - Description: Sync data from source to the Elasticsearch index.
-- Version: 1.1.0
+- Version: 1.2.0
 - Categories: connector
 - Docs: `packages/elastic_connectors/docs/README.md`
 
@@ -1242,7 +1242,7 @@ integrations/
 - Name: `fortinet_fortigate`
 - Path: `packages/fortinet_fortigate/`
 - Description: Collect logs from Fortinet FortiGate firewalls with Elastic Agent.
-- Version: 1.37.1
+- Version: 1.37.2
 - Docs: `packages/fortinet_fortigate/docs/README.md`
 
 ### Fortinet FortiMail
@@ -1690,7 +1690,7 @@ integrations/
 - Name: `juniper_srx`
 - Path: `packages/juniper_srx/`
 - Description: Collect logs from Juniper SRX devices with Elastic Agent.
-- Version: 1.29.0
+- Version: 1.30.0
 - Docs: `packages/juniper_srx/docs/README.md`
 
 ### JupiterOne
@@ -1767,7 +1767,7 @@ integrations/
 - Name: `kubernetes_otel`
 - Path: `packages/kubernetes_otel/`
 - Description: Utilise the pre-built dashboard for OTel-native metrics and events collected from a Kubernetes cluster
-- Version: 3.0.0
+- Version: 3.1.0
 - Categories: kubernetes
 - Docs: `packages/kubernetes_otel/docs/README.md`
 
@@ -2069,7 +2069,7 @@ integrations/
 - Name: `netskope`
 - Path: `packages/netskope/`
 - Description: Collect logs from Netskope with Elastic Agent.
-- Version: 4.2.1
+- Version: 4.2.2
 - Categories: security, network
 - Docs: `packages/netskope/docs/README.md`
 
@@ -2616,7 +2616,7 @@ integrations/
 - Name: `security_detection_engine`
 - Path: `packages/security_detection_engine/`
 - Description: Prebuilt detection rules for Elastic Security
-- Version: 9.6.3
+- Version: 9.6.4-beta.1
 - Categories: security, siem
 - Docs: `packages/security_detection_engine/docs/README.md`
 
@@ -2830,7 +2830,7 @@ integrations/
 - Name: `sysdig`
 - Path: `packages/sysdig/`
 - Description: Collect logs from Sysdig using Elastic Agent.
-- Version: 2.8.0
+- Version: 2.8.1
 - Categories: containers, kubernetes, monitoring
 - Docs: `packages/sysdig/docs/README.md`
 
