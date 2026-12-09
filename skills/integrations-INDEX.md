@@ -243,7 +243,7 @@ integrations/
 - Name: `aws`
 - Path: `packages/aws/`
 - Description: Collect logs and metrics from Amazon Web Services (AWS) with Elastic Agent.
-- Version: 8.21.1
+- Version: 8.21.2
 - Categories: aws, cloud
 - Docs: `packages/aws/docs/README.md`
 
@@ -267,7 +267,7 @@ integrations/
 - Name: `aws_billing`
 - Path: `packages/aws_billing/`
 - Description: Collect AWS CUR 2.0 billing data from S3 with Elastic Agent.
-- Version: 0.2.1
+- Version: 0.2.2
 - Categories: aws, cloud, observability
 - Docs: `packages/aws_billing/docs/README.md`
 
@@ -2616,7 +2616,7 @@ integrations/
 - Name: `security_detection_engine`
 - Path: `packages/security_detection_engine/`
 - Description: Prebuilt detection rules for Elastic Security
-- Version: 9.6.4-beta.1
+- Version: 9.6.4
 - Categories: security, siem
 - Docs: `packages/security_detection_engine/docs/README.md`
 
@@ -2664,7 +2664,7 @@ integrations/
 - Name: `snyk`
 - Path: `packages/snyk/`
 - Description: Collect logs from Snyk with Elastic Agent.
-- Version: 3.8.0
+- Version: 3.8.1
 - Categories: security, cloudsecurity_cdr
 - Docs: `packages/snyk/docs/README.md`
 
@@ -3053,7 +3053,7 @@ integrations/
 - Name: `ti_google_threat_intelligence`
 - Path: `packages/ti_google_threat_intelligence/`
 - Description: Collect Threat Intelligence Events from Google Threat Intelligence using Elastic Agent, and perform enrichment on Elasticsearch by correlating Indicators of Compromise (IOCs).
-- Version: 1.7.0
+- Version: 1.8.0
 - Categories: security, threat_intel
 - Docs: `packages/ti_google_threat_intelligence/docs/README.md`
 
@@ -3443,8 +3443,8 @@ integrations/
 ### Zscaler Private Access
 - Name: `zscaler_zpa`
 - Path: `packages/zscaler_zpa/`
-- Description: Collect logs from Zscaler Private Access (ZPA) with Elastic Agent.
-- Version: 1.26.0
+- Description: Collect logs and metrics from Zscaler Private Access (ZPA) with Elastic Agent.
+- Version: 1.27.0
 - Categories: security, network, vpn_security
 - Docs: `packages/zscaler_zpa/docs/README.md`
 
