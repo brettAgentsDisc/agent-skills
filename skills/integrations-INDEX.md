@@ -718,7 +718,7 @@ integrations/
 - Name: `cisco_nexus`
 - Path: `packages/cisco_nexus/`
 - Description: Collect logs from Cisco Nexus with Elastic Agent.
-- Version: 1.8.0
+- Version: 1.8.1
 - Categories: network, security
 - Docs: `packages/cisco_nexus/docs/README.md`
 
@@ -790,7 +790,7 @@ integrations/
 - Name: `cloud_defend`
 - Path: `packages/cloud_defend/`
 - Description: Elastic Defend for Containers (BETA) provides cloud-native runtime protections for containerized environments.
-- Version: 1.4.3-beta
+- Version: 1.5.0-beta
 - Categories: containers, kubernetes
 - Docs: `packages/cloud_defend/docs/README.md`
 
@@ -1009,7 +1009,7 @@ integrations/
 - Name: `elastic_agent`
 - Path: `packages/elastic_agent/`
 - Description: Collect logs and metrics from Elastic Agents.
-- Version: 2.9.7
+- Version: 2.9.8
 - Docs: `packages/elastic_agent/docs/README.md`
 
 ### Elastic Content Crawlers
@@ -2157,7 +2157,7 @@ integrations/
 - Name: `o365`
 - Path: `packages/o365/`
 - Description: Collect logs from Microsoft Office 365 with Elastic Agent.
-- Version: 4.1.0
+- Version: 5.0.0
 - Categories: security, productivity_security
 - Docs: `packages/o365/docs/README.md`
 
