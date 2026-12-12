@@ -1110,7 +1110,7 @@ integrations/
 - Name: `eset_protect`
 - Path: `packages/eset_protect/`
 - Description: Collect logs from ESET PROTECT with Elastic Agent.
-- Version: 2.9.1
+- Version: 2.9.2
 - Categories: security, edr_xdr, vulnerability_management
 - Docs: `packages/eset_protect/docs/README.md`
 
@@ -3316,7 +3316,7 @@ integrations/
 - Name: `watchguard_firebox`
 - Path: `packages/watchguard_firebox/`
 - Description: Collect logs from WatchGuard Firebox with Elastic Agent.
-- Version: 1.6.4
+- Version: 1.6.5
 - Categories: security, network, firewall_security
 - Docs: `packages/watchguard_firebox/docs/README.md`
 
