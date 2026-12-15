@@ -211,7 +211,7 @@ integrations/
 - Name: `auditd`
 - Path: `packages/auditd/`
 - Description: Collect logs from Linux audit daemon with Elastic Agent.
-- Version: 3.26.1
+- Version: 3.27.0
 - Categories: security, auditd
 - Docs: `packages/auditd/docs/README.md`
 
@@ -662,7 +662,7 @@ integrations/
 - Name: `cisco_asa`
 - Path: `packages/cisco_asa/`
 - Description: Collect logs from Cisco ASA with Elastic Agent.
-- Version: 2.48.0
+- Version: 2.48.1
 - Categories: network, security, firewall_security
 - Docs: `packages/cisco_asa/docs/README.md`
 
@@ -782,7 +782,7 @@ integrations/
 - Name: `cloud_asset_inventory`
 - Path: `packages/cloud_asset_inventory/`
 - Description: Discover and Create Cloud Assets Discovery
-- Version: 1.7.2
+- Version: 1.7.3
 - Categories: security, asset_inventory, cloudsecurity_cdr
 - Docs: `packages/cloud_asset_inventory/docs/README.md`
 
@@ -1182,7 +1182,7 @@ integrations/
 - Name: `fim`
 - Path: `packages/fim/`
 - Description: The File Integrity Monitoring integration reports filesystem changes in real time.
-- Version: 1.19.0
+- Version: 2.0.0
 - Categories: security
 - Docs: `packages/fim/docs/README.md`
 
@@ -1831,7 +1831,7 @@ integrations/
 - Name: `m365_defender`
 - Path: `packages/m365_defender/`
 - Description: Collect logs from Microsoft Defender XDR with Elastic Agent.
-- Version: 5.23.0
+- Version: 5.24.0
 - Categories: security, edr_xdr, vulnerability_workflow, cloudsecurity_cdr
 - Docs: `packages/m365_defender/docs/README.md`
 
@@ -1879,7 +1879,7 @@ integrations/
 - Name: `microsoft_defender_cloud`
 - Path: `packages/microsoft_defender_cloud/`
 - Description: Collect logs from Microsoft Defender for Cloud with Elastic Agent.
-- Version: 3.10.0
+- Version: 3.11.0
 - Categories: security, cloudsecurity_cdr, vulnerability_workflow, misconfiguration_workflow
 - Docs: `packages/microsoft_defender_cloud/docs/README.md`
 
@@ -2783,7 +2783,7 @@ integrations/
 - Name: `suricata`
 - Path: `packages/suricata/`
 - Description: Collect logs from Suricata with Elastic Agent.
-- Version: 2.27.1
+- Version: 2.28.0
 - Categories: network, security, ids_ips
 - Docs: `packages/suricata/docs/README.md`
 
@@ -2854,7 +2854,7 @@ integrations/
 - Name: `system`
 - Path: `packages/system/`
 - Description: Collect system logs and metrics from your servers with Elastic Agent.
-- Version: 3.5.1
+- Version: 3.6.0
 - Categories: os_system
 - Docs: `packages/system/docs/README.md`
 
@@ -3316,7 +3316,7 @@ integrations/
 - Name: `watchguard_firebox`
 - Path: `packages/watchguard_firebox/`
 - Description: Collect logs from WatchGuard Firebox with Elastic Agent.
-- Version: 1.6.5
+- Version: 1.6.6
 - Categories: security, network, firewall_security
 - Docs: `packages/watchguard_firebox/docs/README.md`
 
@@ -3436,7 +3436,7 @@ integrations/
 - Name: `zscaler_zia`
 - Path: `packages/zscaler_zia/`
 - Description: Collect logs from Zscaler Internet Access (ZIA) with Elastic Agent.
-- Version: 4.5.0
+- Version: 4.5.1
 - Categories: security, network
 - Docs: `packages/zscaler_zia/docs/README.md`
 
