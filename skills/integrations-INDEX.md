@@ -607,7 +607,7 @@ integrations/
 - Name: `cel`
 - Path: `packages/cel/`
 - Description: Collect custom events from an API with Elastic agent
-- Version: 1.21.1
+- Version: 1.22.0
 - Categories: custom
 - Docs: `packages/cel/docs/README.md`
 
@@ -813,7 +813,7 @@ integrations/
 - Name: `cloudflare_logpush`
 - Path: `packages/cloudflare_logpush/`
 - Description: Collect logs from Cloudflare with Elastic Agent.
-- Version: 2.7.1
+- Version: 2.8.0
 - Categories: security, network, cdn_security
 - Docs: `packages/cloudflare_logpush/docs/README.md`
 
@@ -893,7 +893,7 @@ integrations/
 - Name: `crowdstrike`
 - Path: `packages/crowdstrike/`
 - Description: Collect logs from Crowdstrike with Elastic Agent.
-- Version: 5.0.0
+- Version: 5.1.0
 - Docs: `packages/crowdstrike/docs/README.md`
 
 ### CyberArk EPM
@@ -1062,7 +1062,7 @@ integrations/
 - Name: `entityanalytics_ad`
 - Path: `packages/entityanalytics_ad/`
 - Description: Collect User Identities from Active Directory Entity with Elastic Agent.
-- Version: 0.24.3
+- Version: 0.24.4
 - Categories: security, advanced_analytics_ueba
 - Docs: `packages/entityanalytics_ad/docs/README.md`
 
@@ -1965,7 +1965,7 @@ integrations/
 - Name: `modsecurity`
 - Path: `packages/modsecurity/`
 - Description: Collect logs from ModSecurity with Elastic Agent
-- Version: 1.24.0
+- Version: 1.25.0
 - Categories: security, network, web_application_firewall
 - Docs: `packages/modsecurity/docs/README.md`
 
@@ -2489,7 +2489,7 @@ integrations/
 - Name: `qualys_vmdr`
 - Path: `packages/qualys_vmdr/`
 - Description: Collect data from Qualys VMDR platform with Elastic Agent.
-- Version: 6.23.0
+- Version: 6.24.0
 - Categories: security, vulnerability_management, vulnerability_workflow, cloudsecurity_cdr
 - Docs: `packages/qualys_vmdr/docs/README.md`
 
@@ -2854,7 +2854,7 @@ integrations/
 - Name: `system`
 - Path: `packages/system/`
 - Description: Collect system logs and metrics from your servers with Elastic Agent.
-- Version: 3.6.0
+- Version: 3.6.1
 - Categories: os_system
 - Docs: `packages/system/docs/README.md`
 
@@ -3340,7 +3340,7 @@ integrations/
 - Name: `windows`
 - Path: `packages/windows/`
 - Description: Collect logs and metrics from Windows OS and services with Elastic Agent.
-- Version: 3.13.1
+- Version: 3.13.2
 - Categories: os_system, security
 - Docs: `packages/windows/docs/README.md`
 
@@ -3444,7 +3444,7 @@ integrations/
 - Name: `zscaler_zpa`
 - Path: `packages/zscaler_zpa/`
 - Description: Collect logs and metrics from Zscaler Private Access (ZPA) with Elastic Agent.
-- Version: 1.27.0
+- Version: 1.28.0
 - Categories: security, network, vpn_security
 - Docs: `packages/zscaler_zpa/docs/README.md`
 
