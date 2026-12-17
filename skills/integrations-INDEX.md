@@ -782,7 +782,7 @@ integrations/
 - Name: `cloud_asset_inventory`
 - Path: `packages/cloud_asset_inventory/`
 - Description: Discover and Create Cloud Assets Discovery
-- Version: 1.7.3
+- Version: 1.8.0
 - Categories: security, asset_inventory, cloudsecurity_cdr
 - Docs: `packages/cloud_asset_inventory/docs/README.md`
 
@@ -798,7 +798,7 @@ integrations/
 - Name: `cloud_security_posture`
 - Path: `packages/cloud_security_posture/`
 - Description: Identify & remediate configuration risks in your Cloud infrastructure
-- Version: 3.5.2-preview01
+- Version: 3.6.0-preview01
 - Categories: security, cloudsecurity_cdr, misconfiguration_workflow, vulnerability_workflow
 - Docs: `packages/cloud_security_posture/docs/README.md`
 
@@ -896,26 +896,26 @@ integrations/
 - Version: 5.1.0
 - Docs: `packages/crowdstrike/docs/README.md`
 
-### CyberArk EPM
+### Idira Endpoint Privilege Manager
 - Name: `cyberark_epm`
 - Path: `packages/cyberark_epm/`
-- Description: Collect logs from CyberArk EPM with Elastic Agent.
-- Version: 1.8.0
+- Description: Collect logs from Idira Endpoint Privilege Manager (formerly CyberArk EPM) with Elastic Agent.
+- Version: 1.9.0
 - Categories: security
 - Docs: `packages/cyberark_epm/docs/README.md`
 
-### Cyberark Privileged Threat Analytics
+### Idira Privileged Threat Analytics (PTA)
 - Name: `cyberark_pta`
 - Path: `packages/cyberark_pta/`
-- Description: Collect security logs from Cyberark PTA integration.
-- Version: 1.16.0
+- Description: Collect security logs from Idira Privileged Threat Analytics (PTA), formerly CyberArk PTA.
+- Version: 1.17.0
 - Docs: `packages/cyberark_pta/docs/README.md`
 
-### CyberArk Privileged Access Security
+### Idira Privileged Access Manager, Self-Hosted
 - Name: `cyberarkpas`
 - Path: `packages/cyberarkpas/`
-- Description: Collect logs from CyberArk Privileged Access Security with Elastic Agent.
-- Version: 2.29.0
+- Description: Collect logs from Idira Privileged Access Manager, Self-Hosted (formerly CyberArk Privileged Access Security) with Elastic Agent.
+- Version: 2.30.0
 - Docs: `packages/cyberarkpas/docs/README.md`
 
 ### Cybereason
@@ -1242,7 +1242,7 @@ integrations/
 - Name: `fortinet_fortigate`
 - Path: `packages/fortinet_fortigate/`
 - Description: Collect logs from Fortinet FortiGate firewalls with Elastic Agent.
-- Version: 1.37.2
+- Version: 1.38.0
 - Docs: `packages/fortinet_fortigate/docs/README.md`
 
 ### Fortinet FortiMail
@@ -2157,7 +2157,7 @@ integrations/
 - Name: `o365`
 - Path: `packages/o365/`
 - Description: Collect logs from Microsoft Office 365 with Elastic Agent.
-- Version: 5.0.0
+- Version: 5.0.1
 - Categories: security, productivity_security
 - Docs: `packages/o365/docs/README.md`
 
@@ -3340,7 +3340,7 @@ integrations/
 - Name: `windows`
 - Path: `packages/windows/`
 - Description: Collect logs and metrics from Windows OS and services with Elastic Agent.
-- Version: 3.13.2
+- Version: 3.13.3
 - Categories: os_system, security
 - Docs: `packages/windows/docs/README.md`
 
