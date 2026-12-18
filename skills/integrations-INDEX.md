@@ -211,7 +211,7 @@ integrations/
 - Name: `auditd`
 - Path: `packages/auditd/`
 - Description: Collect logs from Linux audit daemon with Elastic Agent.
-- Version: 3.27.0
+- Version: 3.27.1
 - Categories: security, auditd
 - Docs: `packages/auditd/docs/README.md`
 
@@ -219,7 +219,7 @@ integrations/
 - Name: `auditd_manager`
 - Path: `packages/auditd_manager/`
 - Description: The Auditd Manager Integration receives audit events from the Linux Audit Framework that is a part of the Linux kernel.
-- Version: 1.21.1
+- Version: 1.21.2
 - Categories: security, auditd
 - Docs: `packages/auditd_manager/docs/README.md`
 
@@ -893,14 +893,14 @@ integrations/
 - Name: `crowdstrike`
 - Path: `packages/crowdstrike/`
 - Description: Collect logs from Crowdstrike with Elastic Agent.
-- Version: 5.1.0
+- Version: 5.1.1
 - Docs: `packages/crowdstrike/docs/README.md`
 
 ### Idira Endpoint Privilege Manager
 - Name: `cyberark_epm`
 - Path: `packages/cyberark_epm/`
 - Description: Collect logs from Idira Endpoint Privilege Manager (formerly CyberArk EPM) with Elastic Agent.
-- Version: 1.9.0
+- Version: 1.10.0
 - Categories: security
 - Docs: `packages/cyberark_epm/docs/README.md`
 
@@ -908,14 +908,14 @@ integrations/
 - Name: `cyberark_pta`
 - Path: `packages/cyberark_pta/`
 - Description: Collect security logs from Idira Privileged Threat Analytics (PTA), formerly CyberArk PTA.
-- Version: 1.17.0
+- Version: 1.18.0
 - Docs: `packages/cyberark_pta/docs/README.md`
 
 ### Idira Privileged Access Manager, Self-Hosted
 - Name: `cyberarkpas`
 - Path: `packages/cyberarkpas/`
 - Description: Collect logs from Idira Privileged Access Manager, Self-Hosted (formerly CyberArk Privileged Access Security) with Elastic Agent.
-- Version: 2.30.0
+- Version: 2.31.0
 - Docs: `packages/cyberarkpas/docs/README.md`
 
 ### Cybereason
@@ -2435,7 +2435,7 @@ integrations/
 - Name: `proofpoint_itm`
 - Path: `packages/proofpoint_itm/`
 - Description: Collect logs from Proofpoint ITM using Elastic Agent.
-- Version: 1.4.0
+- Version: 1.4.1
 - Categories: security
 - Docs: `packages/proofpoint_itm/docs/README.md`
 
@@ -2616,7 +2616,7 @@ integrations/
 - Name: `security_detection_engine`
 - Path: `packages/security_detection_engine/`
 - Description: Prebuilt detection rules for Elastic Security
-- Version: 9.6.5
+- Version: 9.6.6-beta.1
 - Categories: security, siem
 - Docs: `packages/security_detection_engine/docs/README.md`
 
@@ -2854,7 +2854,7 @@ integrations/
 - Name: `system`
 - Path: `packages/system/`
 - Description: Collect system logs and metrics from your servers with Elastic Agent.
-- Version: 3.6.1
+- Version: 3.7.0
 - Categories: os_system
 - Docs: `packages/system/docs/README.md`
 
@@ -2902,7 +2902,7 @@ integrations/
 - Name: `tenable_io`
 - Path: `packages/tenable_io/`
 - Description: Collect logs from Tenable Vulnerability Management with Elastic Agent.
-- Version: 4.16.0
+- Version: 4.16.1
 - Categories: security, vulnerability_management, vulnerability_workflow, cloudsecurity_cdr
 - Docs: `packages/tenable_io/docs/README.md`
 
@@ -3045,7 +3045,7 @@ integrations/
 - Name: `ti_flashpoint`
 - Path: `packages/ti_flashpoint/`
 - Description: Collect logs from Flashpoint with Elastic Agent.
-- Version: 0.8.1
+- Version: 0.8.2
 - Categories: security, threat_intel
 - Docs: `packages/ti_flashpoint/docs/README.md`
 
@@ -3340,7 +3340,7 @@ integrations/
 - Name: `windows`
 - Path: `packages/windows/`
 - Description: Collect logs and metrics from Windows OS and services with Elastic Agent.
-- Version: 3.13.3
+- Version: 3.14.0
 - Categories: os_system, security
 - Docs: `packages/windows/docs/README.md`
 
