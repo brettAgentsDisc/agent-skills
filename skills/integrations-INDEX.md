@@ -662,7 +662,7 @@ integrations/
 - Name: `cisco_asa`
 - Path: `packages/cisco_asa/`
 - Description: Collect logs from Cisco ASA with Elastic Agent.
-- Version: 2.48.1
+- Version: 2.48.2
 - Categories: network, security, firewall_security
 - Docs: `packages/cisco_asa/docs/README.md`
 
@@ -853,7 +853,7 @@ integrations/
 - Name: `corelight`
 - Path: `packages/corelight/`
 - Description: Collect logs from Corelight with Elastic Agent.
-- Version: 1.5.0
+- Version: 1.6.0
 - Categories: security, dns_security, network, network_security, vpn_security
 - Docs: `packages/corelight/docs/README.md`
 
@@ -908,14 +908,14 @@ integrations/
 - Name: `cyberark_pta`
 - Path: `packages/cyberark_pta/`
 - Description: Collect security logs from Idira Privileged Threat Analytics (PTA), formerly CyberArk PTA.
-- Version: 1.18.0
+- Version: 1.18.1
 - Docs: `packages/cyberark_pta/docs/README.md`
 
 ### Idira Privileged Access Manager, Self-Hosted
 - Name: `cyberarkpas`
 - Path: `packages/cyberarkpas/`
 - Description: Collect logs from Idira Privileged Access Manager, Self-Hosted (formerly CyberArk Privileged Access Security) with Elastic Agent.
-- Version: 2.31.0
+- Version: 2.32.0
 - Docs: `packages/cyberarkpas/docs/README.md`
 
 ### Cybereason
@@ -1398,7 +1398,7 @@ integrations/
 - Name: `greenhouse`
 - Path: `packages/greenhouse/`
 - Description: Collect audit logs from Greenhouse ATS with Elastic Agent.
-- Version: 0.3.2
+- Version: 0.3.3
 - Categories: security
 - Docs: `packages/greenhouse/docs/README.md`
 
@@ -2616,7 +2616,7 @@ integrations/
 - Name: `security_detection_engine`
 - Path: `packages/security_detection_engine/`
 - Description: Prebuilt detection rules for Elastic Security
-- Version: 9.6.6-beta.1
+- Version: 9.6.6
 - Categories: security, siem
 - Docs: `packages/security_detection_engine/docs/README.md`
 
@@ -3085,7 +3085,7 @@ integrations/
 - Name: `ti_misp`
 - Path: `packages/ti_misp/`
 - Description: Ingest threat intelligence indicators from MISP platform with Elastic Agent.
-- Version: 1.50.0
+- Version: 1.51.0
 - Categories: security, threat_intel
 - Docs: `packages/ti_misp/docs/README.md`
 
