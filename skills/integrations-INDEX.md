@@ -2363,7 +2363,7 @@ integrations/
 - Name: `prisma_cloud`
 - Path: `packages/prisma_cloud/`
 - Description: Collect logs from Prisma Cloud with Elastic Agent.
-- Version: 4.5.1
+- Version: 4.6.0
 - Categories: security, cloudsecurity_cdr, misconfiguration_workflow, vulnerability_workflow
 - Docs: `packages/prisma_cloud/docs/README.md`
 
@@ -2632,7 +2632,7 @@ integrations/
 - Name: `sentinel_one_cloud_funnel`
 - Path: `packages/sentinel_one_cloud_funnel/`
 - Description: Collect logs from SentinelOne Cloud Funnel with Elastic Agent.
-- Version: 1.16.0
+- Version: 1.17.0
 - Categories: security, edr_xdr
 - Docs: `packages/sentinel_one_cloud_funnel/docs/README.md`
 
