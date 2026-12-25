@@ -100,7 +100,7 @@ integrations/
 - Name: `akamai`
 - Path: `packages/akamai/`
 - Description: Collect logs from Akamai with Elastic Agent.
-- Version: 4.3.0
+- Version: 4.3.1
 - Docs: `packages/akamai/docs/README.md`
 
 ### Amazon Security Lake
@@ -678,7 +678,7 @@ integrations/
 - Name: `cisco_ftd`
 - Path: `packages/cisco_ftd/`
 - Description: Collect logs from Cisco FTD with Elastic Agent.
-- Version: 3.15.0
+- Version: 3.15.1
 - Categories: network, security, firewall_security
 - Docs: `packages/cisco_ftd/docs/README.md`
 
@@ -686,7 +686,7 @@ integrations/
 - Name: `cisco_ios`
 - Path: `packages/cisco_ios/`
 - Description: Collect logs from Cisco IOS with Elastic Agent.
-- Version: 1.37.0
+- Version: 1.37.1
 - Categories: network, security
 - Docs: `packages/cisco_ios/docs/README.md`
 
@@ -758,7 +758,7 @@ integrations/
 - Name: `citrix_waf`
 - Path: `packages/citrix_waf/`
 - Description: Ingest events from Citrix Systems Web App Firewall.
-- Version: 1.22.0
+- Version: 1.22.1
 - Categories: network, security, web_application_firewall
 - Docs: `packages/citrix_waf/docs/README.md`
 
@@ -1327,7 +1327,7 @@ integrations/
 - Name: `github`
 - Path: `packages/github/`
 - Description: Collect logs from GitHub with Elastic Agent.
-- Version: 3.1.0
+- Version: 3.1.1
 - Docs: `packages/github/docs/README.md`
 
 ### GitLab
@@ -1358,7 +1358,7 @@ integrations/
 - Name: `google_cloud_storage`
 - Path: `packages/google_cloud_storage/`
 - Description: Collect JSON data from configured GCS Bucket with Elastic Agent.
-- Version: 2.2.0
+- Version: 2.2.1
 - Categories: custom, cloud
 - Docs: `packages/google_cloud_storage/docs/README.md`
 
@@ -1636,7 +1636,7 @@ integrations/
 - Name: `jamf_pro`
 - Path: `packages/jamf_pro/`
 - Description: Collect logs and inventory data from Jamf Pro with Elastic Agent
-- Version: 4.0.0
+- Version: 4.1.0
 - Categories: cloud, custom
 - Docs: `packages/jamf_pro/docs/README.md`
 
@@ -1745,7 +1745,7 @@ integrations/
 - Name: `keycloak`
 - Path: `packages/keycloak/`
 - Description: Collect logs from Keycloak with Elastic Agent.
-- Version: 1.33.0
+- Version: 1.33.1
 - Docs: `packages/keycloak/docs/README.md`
 
 ### Kibana
@@ -2069,7 +2069,7 @@ integrations/
 - Name: `netskope`
 - Path: `packages/netskope/`
 - Description: Collect logs from Netskope with Elastic Agent.
-- Version: 4.2.2
+- Version: 4.2.3
 - Categories: security, network
 - Docs: `packages/netskope/docs/README.md`
 
@@ -2268,7 +2268,7 @@ integrations/
 - Name: `panw`
 - Path: `packages/panw/`
 - Description: Collect logs from Palo Alto next-gen firewalls with Elastic Agent.
-- Version: 5.5.3
+- Version: 5.5.4
 - Categories: security, network
 - Docs: `packages/panw/docs/README.md`
 
@@ -2276,7 +2276,7 @@ integrations/
 - Name: `panw_cortex_xdr`
 - Path: `packages/panw_cortex_xdr/`
 - Description: Collect logs from Palo Alto Cortex XDR with Elastic Agent.
-- Version: 4.0.2
+- Version: 4.0.3
 - Categories: security, edr_xdr
 - Docs: `packages/panw_cortex_xdr/docs/README.md`
 
@@ -2292,7 +2292,7 @@ integrations/
 - Name: `pfsense`
 - Path: `packages/pfsense/`
 - Description: Collect logs from pfSense and OPNsense with Elastic Agent.
-- Version: 1.25.4
+- Version: 1.25.5
 - Categories: network, security, firewall_security
 - Docs: `packages/pfsense/docs/README.md`
 
@@ -2632,7 +2632,7 @@ integrations/
 - Name: `sentinel_one_cloud_funnel`
 - Path: `packages/sentinel_one_cloud_funnel/`
 - Description: Collect logs from SentinelOne Cloud Funnel with Elastic Agent.
-- Version: 1.17.0
+- Version: 1.17.1
 - Categories: security, edr_xdr
 - Docs: `packages/sentinel_one_cloud_funnel/docs/README.md`
 
@@ -2807,7 +2807,7 @@ integrations/
 - Name: `symantec_endpoint_security`
 - Path: `packages/symantec_endpoint_security/`
 - Description: Collect logs from Symantec Endpoint Security with Elastic Agent.
-- Version: 1.18.0
+- Version: 1.18.1
 - Categories: security, edr_xdr
 - Docs: `packages/symantec_endpoint_security/docs/README.md`
 
