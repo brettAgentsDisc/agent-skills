@@ -1612,7 +1612,7 @@ integrations/
 - Name: `island_browser`
 - Path: `packages/island_browser/`
 - Description: Collect logs from Island Browser with Elastic Agent.
-- Version: 1.8.1
+- Version: 1.8.2
 - Categories: security
 - Docs: `packages/island_browser/docs/README.md`
 
