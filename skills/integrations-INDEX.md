@@ -813,7 +813,7 @@ integrations/
 - Name: `cloudflare_logpush`
 - Path: `packages/cloudflare_logpush/`
 - Description: Collect logs from Cloudflare with Elastic Agent.
-- Version: 2.8.0
+- Version: 2.9.1
 - Categories: security, network, cdn_security
 - Docs: `packages/cloudflare_logpush/docs/README.md`
 
@@ -1150,7 +1150,7 @@ integrations/
 - Name: `f5_bigip`
 - Path: `packages/f5_bigip/`
 - Description: Collect logs from F5 BIG-IP with Elastic Agent.
-- Version: 1.30.0
+- Version: 1.30.1
 - Categories: security
 - Docs: `packages/f5_bigip/docs/README.md`
 
@@ -1887,7 +1887,7 @@ integrations/
 - Name: `microsoft_defender_endpoint`
 - Path: `packages/microsoft_defender_endpoint/`
 - Description: Collect logs from Microsoft Defender for Endpoint with Elastic Agent.
-- Version: 4.15.0
+- Version: 4.16.0
 - Categories: security, edr_xdr
 - Docs: `packages/microsoft_defender_endpoint/docs/README.md`
 
@@ -2584,7 +2584,7 @@ integrations/
 - Name: `sailpoint_identity_sc`
 - Path: `packages/sailpoint_identity_sc/`
 - Description: Sailpoint identity security cloud provides enterprise identity governance and security capabilities. The integration allows users to extract audit information from their identity security cloud tenant using the ISC's AuditEvent API.
-- Version: 2.1.0
+- Version: 2.1.1
 - Categories: security
 - Docs: `packages/sailpoint_identity_sc/docs/README.md`
 
