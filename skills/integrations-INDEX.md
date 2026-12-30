@@ -1062,7 +1062,7 @@ integrations/
 - Name: `entityanalytics_ad`
 - Path: `packages/entityanalytics_ad/`
 - Description: Collect User Identities from Active Directory Entity with Elastic Agent.
-- Version: 0.24.4
+- Version: 0.24.5
 - Categories: security, advanced_analytics_ueba
 - Docs: `packages/entityanalytics_ad/docs/README.md`
 
@@ -1150,7 +1150,7 @@ integrations/
 - Name: `f5_bigip`
 - Path: `packages/f5_bigip/`
 - Description: Collect logs from F5 BIG-IP with Elastic Agent.
-- Version: 1.30.1
+- Version: 1.31.0
 - Categories: security
 - Docs: `packages/f5_bigip/docs/README.md`
 
@@ -2173,7 +2173,7 @@ integrations/
 - Name: `okta`
 - Path: `packages/okta/`
 - Description: Collect and parse event logs from Okta API with Elastic Agent.
-- Version: 3.20.1
+- Version: 3.20.2
 - Docs: `packages/okta/docs/README.md`
 
 ### OpenAI
@@ -2467,7 +2467,7 @@ integrations/
 - Name: `pulse_connect_secure`
 - Path: `packages/pulse_connect_secure/`
 - Description: Collect logs from Pulse Connect Secure with Elastic Agent.
-- Version: 2.6.2
+- Version: 2.6.3
 - Docs: `packages/pulse_connect_secure/docs/README.md`
 
 ### QNAP NAS
@@ -3228,7 +3228,7 @@ integrations/
 - Name: `udp`
 - Path: `packages/udp/`
 - Description: Collect raw UDP data from listening UDP port with Elastic Agent.
-- Version: 2.5.1
+- Version: 2.5.2
 - Categories: custom, custom_logs
 - Docs: `packages/udp/docs/README.md`
 
@@ -3356,7 +3356,7 @@ integrations/
 - Name: `winlog`
 - Path: `packages/winlog/`
 - Description: Collect and parse logs from any Windows event log channel with Elastic Agent.
-- Version: 2.6.1
+- Version: 2.6.2
 - Categories: custom, os_system
 - Docs: `packages/winlog/docs/README.md`
 
