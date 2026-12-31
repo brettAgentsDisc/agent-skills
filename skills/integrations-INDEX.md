@@ -243,7 +243,7 @@ integrations/
 - Name: `aws`
 - Path: `packages/aws/`
 - Description: Collect logs and metrics from Amazon Web Services (AWS) with Elastic Agent.
-- Version: 8.21.2
+- Version: 8.21.4
 - Categories: aws, cloud
 - Docs: `packages/aws/docs/README.md`
 
@@ -251,7 +251,7 @@ integrations/
 - Name: `aws_bedrock`
 - Path: `packages/aws_bedrock/`
 - Description: Collect Amazon Bedrock model invocation logs and runtime metrics with Elastic Agent.
-- Version: 2.4.0
+- Version: 2.4.1
 - Categories: aws, cloud, observability, security
 - Docs: `packages/aws_bedrock/docs/README.md`
 
@@ -1110,7 +1110,7 @@ integrations/
 - Name: `eset_protect`
 - Path: `packages/eset_protect/`
 - Description: Collect logs from ESET PROTECT with Elastic Agent.
-- Version: 2.9.2
+- Version: 2.10.0
 - Categories: security, edr_xdr, vulnerability_management
 - Docs: `packages/eset_protect/docs/README.md`
 
@@ -1221,7 +1221,7 @@ integrations/
 - Name: `forgerock`
 - Path: `packages/forgerock/`
 - Description: Collect audit logs from ForgeRock with Elastic Agent.
-- Version: 1.27.0
+- Version: 1.28.0
 - Docs: `packages/forgerock/docs/README.md`
 
 ### Fortinet FortiClient Logs (Deprecated)
@@ -1327,14 +1327,14 @@ integrations/
 - Name: `github`
 - Path: `packages/github/`
 - Description: Collect logs from GitHub with Elastic Agent.
-- Version: 3.1.1
+- Version: 3.1.2
 - Docs: `packages/github/docs/README.md`
 
 ### GitLab
 - Name: `gitlab`
 - Path: `packages/gitlab/`
 - Description: Collect logs from GitLab with Elastic Agent.
-- Version: 3.1.0
+- Version: 3.1.1
 - Categories: productivity, productivity_security, security
 - Docs: `packages/gitlab/docs/README.md`
 
@@ -1823,7 +1823,7 @@ integrations/
 - Name: `lyve_cloud`
 - Path: `packages/lyve_cloud/`
 - Description: Collect S3 API audit log from Lyve Cloud with Elastic Agent.
-- Version: 1.18.0
+- Version: 1.18.1
 - Categories: security
 - Docs: `packages/lyve_cloud/docs/README.md`
 
@@ -1831,7 +1831,7 @@ integrations/
 - Name: `m365_defender`
 - Path: `packages/m365_defender/`
 - Description: Collect logs from Microsoft Defender XDR with Elastic Agent.
-- Version: 5.24.0
+- Version: 5.25.0
 - Categories: security, edr_xdr, vulnerability_workflow, cloudsecurity_cdr
 - Docs: `packages/m365_defender/docs/README.md`
 
@@ -1839,7 +1839,7 @@ integrations/
 - Name: `macos`
 - Path: `packages/macos/`
 - Description: Collect logs from macOS with Elastic Agent.
-- Version: 1.0.2
+- Version: 1.0.3
 - Categories: security
 - Docs: `packages/macos/docs/README.md`
 
@@ -1887,7 +1887,7 @@ integrations/
 - Name: `microsoft_defender_endpoint`
 - Path: `packages/microsoft_defender_endpoint/`
 - Description: Collect logs from Microsoft Defender for Endpoint with Elastic Agent.
-- Version: 4.16.0
+- Version: 5.0.0
 - Categories: security, edr_xdr
 - Docs: `packages/microsoft_defender_endpoint/docs/README.md`
 
@@ -2069,7 +2069,7 @@ integrations/
 - Name: `netskope`
 - Path: `packages/netskope/`
 - Description: Collect logs from Netskope with Elastic Agent.
-- Version: 4.2.3
+- Version: 4.2.4
 - Categories: security, network
 - Docs: `packages/netskope/docs/README.md`
 
@@ -2077,7 +2077,7 @@ integrations/
 - Name: `network_traffic`
 - Path: `packages/network_traffic/`
 - Description: Capture and analyze network traffic from a host with Elastic Agent.
-- Version: 2.0.0
+- Version: 2.0.1
 - Categories: network, security
 - Docs: `packages/network_traffic/docs/README.md`
 
@@ -2640,7 +2640,7 @@ integrations/
 - Name: `servicenow`
 - Path: `packages/servicenow/`
 - Description: Collect logs from ServiceNow with Elastic Agent.
-- Version: 2.3.0
+- Version: 2.3.1
 - Categories: security
 - Docs: `packages/servicenow/docs/README.md`
 
@@ -2775,7 +2775,7 @@ integrations/
 - Name: `sublime_security`
 - Path: `packages/sublime_security/`
 - Description: Collect logs from Sublime Security with Elastic Agent.
-- Version: 1.18.0
+- Version: 1.18.1
 - Categories: security, email_security
 - Docs: `packages/sublime_security/docs/README.md`
 
@@ -2998,7 +2998,7 @@ integrations/
 - Name: `ti_custom`
 - Path: `packages/ti_custom/`
 - Description: Ingest threat intelligence data in STIX 2.1 format with Elastic Agent
-- Version: 1.12.0
+- Version: 1.12.1
 - Categories: custom, security, threat_intel
 - Docs: `packages/ti_custom/docs/README.md`
 
