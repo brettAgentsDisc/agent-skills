@@ -893,7 +893,7 @@ integrations/
 - Name: `crowdstrike`
 - Path: `packages/crowdstrike/`
 - Description: Collect logs from Crowdstrike with Elastic Agent.
-- Version: 5.1.1
+- Version: 5.3.0
 - Docs: `packages/crowdstrike/docs/README.md`
 
 ### Idira Endpoint Privilege Manager
@@ -2998,7 +2998,7 @@ integrations/
 - Name: `ti_custom`
 - Path: `packages/ti_custom/`
 - Description: Ingest threat intelligence data in STIX 2.1 format with Elastic Agent
-- Version: 1.12.1
+- Version: 1.12.2
 - Categories: custom, security, threat_intel
 - Docs: `packages/ti_custom/docs/README.md`
 
